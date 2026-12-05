@@ -13,7 +13,7 @@ Each resource below has a real free excerpt in this repo, so you can judge it be
 | [Store Speed Checklist](https://payhip.com/b/bzH0k) | 62 fixes, ordered by how much speed you get per hour spent |
 | [Post-Purchase Survey Kit](https://payhip.com/b/TRzEF) | 9 questions that reveal why customers buy and why they leave |
 
-Full shop: https://payhip.com/HelooYivPoudos
+Full shop: https://payhip.com/HelooYiv
 
 ## Who it's for
 
